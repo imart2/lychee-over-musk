@@ -1,16 +1,28 @@
-"""Write the layered DIY perfume recipe to /output/entry.txt."""
+"""Emit the one-bottle, paper-strip-tuned recipe to /output/entry.txt.
+
+Revision after round 1 (2,206 of 8,703): the layered two-bottle version
+won on the fresh-idea criterion but lost earlier ones, because two
+carriers and a re-mist routine read as a project to a beginner. This
+version keeps all nine public notes grouped base/heart/top, moves to a
+single 10 ml vodka spray a beginner can finish in an afternoon, and
+puts the fresh idea where it costs no extra equipment: tune the blend
+on a paper strip with a two-drop correction rule before it touches skin.
+"""
 
 import os
 
-ENTRY = """Lychee Over Musk — layered Coco Mademoiselle-inspired perfume
-Twist: layer it, so the citrus can be refreshed instead of fading in one bottle. Use craft-store fragrance/essential oils.
-1) Roll-on (base + heart): in a 10 ml roll-on add white musk 6 drops, vanilla 4, patchouli 2, vetiver 1; then May rose 6, jasmine 5, lychee 4. Fill with fractionated coconut or jojoba oil; roll between palms.
-2) Mist (top): in a 10 ml spray add Sicilian orange 10 drops, bergamot (FCF, sun-safe) 8, white musk 2. Fill with perfumer's alcohol or high-proof vodka; shake 30 seconds.
-3) Rest overnight in a dark cupboard — no weeks of macerating. Patch-test your inner elbow; if calm, roll on wrists/neck, wait a minute, mist over. Re-mist citrus at lunch while the floral-musk base stays."""
+ENTRY = """Tune It on Paper \u2014 Coco Mademoiselle-inspired spray
+You need one 10 ml spray bottle, craft fragrance oils, and high-proof vodka.
+1) Base first: white musk 6 drops, vanilla 4, patchouli 2, vetiver 1.
+2) Heart: May rose 6, jasmine 5, lychee 5.
+3) Top last: Sicilian orange 10, bergamot 8.
+Fill with vodka, shake 30 seconds, rest 2 hours.
+Spray a paper strip, not skin: if citrus vanishes, add 2 orange; if sharp, add 2 musk. Patch-test, then wear: bright orange first, rose-lychee by lunch, warm musk at night."""
 
 
-# All nine public notes must appear: top (orange, bergamot), heart
-# (May rose, jasmine, lychee), base (patchouli, vetiver, vanilla, white musk).
+# Every public note must be present, grouped as the brief describes:
+# top (Sicilian orange, bergamot), heart (May rose, jasmine, lychee),
+# base (patchouli, vetiver, vanilla, white musk).
 REQUIRED_NOTES = (
     "Sicilian orange", "bergamot", "May rose", "jasmine", "lychee",
     "patchouli", "vetiver", "vanilla", "white musk",

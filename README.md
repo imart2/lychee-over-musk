@@ -5,9 +5,10 @@
 [![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/imart2/lychee-over-musk/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 A tiny Python program that writes one short DIY perfume recipe to
-`/output/entry.txt`: a layered, Coco Mademoiselle-inspired blend built from
-its public notes — a floral-musk roll-on (base + heart) worn under a
-refreshable Sicilian orange and bergamot mist (top).
+`/output/entry.txt`: a one-bottle Coco Mademoiselle-inspired spray built
+from its public notes, tuned on a paper strip with a two-drop correction
+rule (add orange if the citrus vanishes, musk if it smells sharp) before
+it ever touches skin.
 
 ## Run it
 
